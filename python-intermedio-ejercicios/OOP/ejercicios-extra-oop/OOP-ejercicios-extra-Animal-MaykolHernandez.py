@@ -3,7 +3,7 @@ class Animal:
         self.name = name
 
     def speak(self):
-        print("Hace un sonido.")
+        return "Hace un sonido."
 
 class Dog(Animal):
     def speak(self):
